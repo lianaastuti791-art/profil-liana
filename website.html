@@ -1,0 +1,285 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profil Liana Astuti</title>  <!-- Google Font -->  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:'Poppins', sans-serif;
+      background: linear-gradient(135deg, #f3e9dc, #e6d3b1);
+      color:#5a3e2b;
+      overflow-x:hidden;
+    }
+
+    /* ORNAMEN BACKGROUND */
+    body::before,
+    body::after{
+      content:"";
+      position:fixed;
+      width:200px;
+      height:200px;
+      background:rgba(139,94,60,0.15);
+      border-radius:50%;
+      z-index:-1;
+      animation:float 8s ease-in-out infinite;
+    }
+
+    body::before{
+      top:-60px;
+      left:-60px;
+    }
+
+    body::after{
+      bottom:-60px;
+      right:-60px;
+      animation-delay:4s;
+    }
+
+    @keyframes float{
+      0%{transform:translateY(0)}
+      50%{transform:translateY(-20px)}
+      100%{transform:translateY(0)}
+    }
+
+    header{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:40px 20px;
+    }
+
+    .card{
+      background:white;
+      max-width:900px;
+      width:100%;
+      border-radius:30px;
+      box-shadow:0 30px 60px rgba(90,62,43,0.25);
+      overflow:hidden;
+      animation:pop 1s ease;
+    }
+
+    @keyframes pop{
+      0%{transform:scale(0.95);opacity:0}
+      100%{transform:scale(1);opacity:1}
+    }
+
+    .hero{
+      background: linear-gradient(135deg, #8b5e3c, #6f4e37);
+      color:white;
+      padding:60px 20px 70px;
+      position:relative;
+    }
+
+    /* ORNAMEN HERO */
+    .hero::after{
+      content:"✦";
+      position:absolute;
+      bottom:15px;
+      left:50%;
+      transform:translateX(-50%);
+      font-size:28px;
+      opacity:0.6;
+      animation:blink 2s infinite;
+    }
+
+    @keyframes blink{
+      0%,100%{opacity:0.3}
+      50%{opacity:1}
+    }
+
+    .profile-img{
+      width:160px;
+      height:160px;
+      border-radius:50%;
+      border:6px solid #f3e9dc;
+      object-fit:cover;
+      margin-bottom:20px;
+      animation:float 3s ease-in-out infinite;
+    }
+
+    .hero h1{
+      font-size:2.6rem;
+      font-weight:700;
+    }
+
+    .hero p{
+      margin-top:10px;
+      font-size:1rem;
+      opacity:0.95;
+    }
+
+    section{
+      padding:45px 30px;
+    }
+
+    section h2{
+      text-align:center;
+      margin-bottom:30px;
+      font-size:1.9rem;
+      color:#6f4e37;
+      position:relative;
+    }
+
+    section h2::after{
+      content:"";
+      display:block;
+      width:60px;
+      height:3px;
+      background:#8b5e3c;
+      margin:12px auto 0;
+      border-radius:2px;
+    }
+
+    .about p{
+      text-align:center;
+      max-width:700px;
+      margin:0 auto;
+      line-height:1.9;
+    }
+
+    .info{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+      gap:22px;
+      margin-top:20px;
+    }
+
+    .info-box{
+      background:#f5ede3;
+      padding:22px;
+      border-radius:18px;
+      text-align:center;
+      transition:0.4s;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .info-box::before{
+      content:"";
+      position:absolute;
+      top:-40px;
+      right:-40px;
+      width:80px;
+      height:80px;
+      background:rgba(139,94,60,0.15);
+      border-radius:50%;
+    }
+
+    .info-box:hover{
+      transform:translateY(-8px) rotate(-1deg);
+      box-shadow:0 15px 30px rgba(90,62,43,0.25);
+    }
+
+    .info-box h3{
+      color:#8b5e3c;
+      margin-bottom:8px;
+      font-size:1.15rem;
+    }
+
+    .education ul{
+      list-style:none;
+      max-width:520px;
+      margin:0 auto;
+    }
+
+    .education li{
+      background:#f5ede3;
+      padding:18px 22px;
+      border-radius:16px;
+      margin-bottom:18px;
+      text-align:center;
+      font-weight:500;
+      position:relative;
+      animation:slideUp 0.8s ease forwards;
+    }
+
+    @keyframes slideUp{
+      from{opacity:0;transform:translateY(20px)}
+      to{opacity:1;transform:translateY(0)}
+    }
+
+    footer{
+      text-align:center;
+      padding:22px;
+      background:#e6d3b1;
+      font-size:0.9rem;
+      color:#5a3e2b;
+    }
+
+    @media(max-width:600px){
+      .hero h1{font-size:2.1rem;}
+    }
+  </style></head>
+<body><header>
+  <div class="card"><!-- HERO -->
+<div class="hero">
+  <!-- Ganti foto.jpg dengan nama file foto kamu -->
+  <img src="foto.jpg" alt="Foto Profil" class="profile-img">
+  <h1>Liana Astuti</h1>
+  <p>Mahasiswi | Tertarik pada Teknologi Informasi & Digital</p>
+</div>
+
+<!-- ABOUT -->
+<section class="about">
+  <h2>Tentang Saya</h2>
+  <p>
+    Saya adalah seorang mahasiswi yang memiliki ketertarikan pada dunia teknologi informasi
+    serta pemanfaatan teknologi digital. Saya senang belajar hal baru dan terus
+    mengembangkan kemampuan diri.
+  </p>
+</section>
+
+<!-- INFO -->
+<section>
+  <h2>Data Pribadi</h2>
+  <div class="info">
+    <div class="info-box">
+      <h3>Tempat, Tanggal Lahir</h3>
+      <p>Kolaka, 28 Agustus 2007</p>
+    </div>
+    <div class="info-box">
+      <h3>Tinggi Badan</h3>
+      <p>160 cm</p>
+    </div>
+    <div class="info-box">
+      <h3>Hobi</h3>
+      <p>Memasak</p>
+    </div>
+    <div class="info-box">
+      <h3>Alamat</h3>
+      <p>Pomalaa</p>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="education">
+  <h2>Pendidikan</h2>
+  <ul>
+    <li><strong>Pendidikan Saat Ini</strong><br>Mahasiswa Semester 1 Teknologi Informasi</li>
+    <li><strong>SD</strong> – SD Negeri 1 Tonggoni</li>
+    <li><strong>SMP</strong> – MTs Nurul Yaqin</li>
+    <li><strong>SMA</strong> – SMA Negeri 1 Pomalaa</li>
+  </ul>
+</section>
+
+  </div>
+</header><!-- CONTACT --><section>
+  <h2>Contact</h2>
+  <div class="info">
+    <div class="info-box">
+      <h3>Email</h3>
+      <p>lianaastuti791@gmail.com</p>
+    </div>
+  </div>
+</section><footer>
+  © 2025 | Website Profil Liana Astuti
+</footer></body>
+</html>
